@@ -1,41 +1,57 @@
-<p align="center">
-    <img title="Laravel Zero" height="100" src="https://raw.githubusercontent.com/laravel-zero/docs/master/images/logo/laravel-zero-readme.png" alt="Laravel Zero Logo" />
-</p>
+# DB-CLI
 
-<p align="center">
-  <a href="https://github.com/laravel-zero/framework/actions"><img src="https://github.com/laravel-zero/laravel-zero/actions/workflows/tests.yml/badge.svg" alt="Build Status" /></a>
-  <a href="https://packagist.org/packages/laravel-zero/framework"><img src="https://img.shields.io/packagist/dt/laravel-zero/framework.svg" alt="Total Downloads" /></a>
-  <a href="https://packagist.org/packages/laravel-zero/framework"><img src="https://img.shields.io/packagist/v/laravel-zero/framework.svg?label=stable" alt="Latest Stable Version" /></a>
-  <a href="https://packagist.org/packages/laravel-zero/framework"><img src="https://img.shields.io/packagist/l/laravel-zero/framework.svg" alt="License" /></a>
-</p>
+Interactive SQLite terminal explorer built with Laravel Zero.
 
-Laravel Zero was created by [Nuno Maduro](https://github.com/nunomaduro) and [Owen Voke](https://github.com/owenvoke), and is a micro-framework that provides an elegant starting point for your console application. It is an **unofficial** and customized version of Laravel optimized for building command-line applications.
+```text
+ ____  ____        ________    ____
+/ __ \/ __ )      / ____/ /   /  _/
+/ / / / __  |_____/ /   / /    / /
+/ /_/ / /_/ /_____/ /___/ /____/ /
+/_____/_____/      \____/_____/___/
+```
 
-- Built on top of the [Laravel](https://laravel.com) components.
-- Optional installation of Laravel [Eloquent](https://laravel-zero.com/docs/database/), Laravel [Logging](https://laravel-zero.com/docs/logging/) and many others.
-- Supports interactive [menus](https://laravel-zero.com/docs/build-interactive-menus/) and [desktop notifications](https://laravel-zero.com/docs/send-desktop-notifications/) on Linux, Windows & MacOS.
-- Ships with a [Scheduler](https://laravel-zero.com/docs/task-scheduling/) and  a [Standalone Compiler](https://laravel-zero.com/docs/build-a-standalone-application/).
-- Integration with [Collision](https://github.com/nunomaduro/collision) - Beautiful error reporting
-- Follow the creator Nuno Maduro:
-    - YouTube: **[youtube.com/@nunomaduro](https://www.youtube.com/@nunomaduro)** — Videos every weekday
-    - Twitch: **[twitch.tv/enunomaduro](https://www.twitch.tv/enunomaduro)** — Streams (almost) every weekday
-    - Twitter / X: **[x.com/enunomaduro](https://x.com/enunomaduro)**
-    - LinkedIn: **[linkedin.com/in/nunomaduro](https://www.linkedin.com/in/nunomaduro)**
-    - Instagram: **[instagram.com/enunomaduro](https://www.instagram.com/enunomaduro)**
-    - Tiktok: **[tiktok.com/@enunomaduro](https://www.tiktok.com/@enunomaduro)**
+## Features
 
-------
+- Select and persist your active SQLite file in `db.json`
+- Single-screen TUI (`open` / `start`) with:
+  - table sidebar navigation
+  - row browsing 
+  - pagination with left/right arrows
+  - in-screen SQL query editor and in-pane query results
 
-## Documentation
+## Requirements
 
-For full documentation, visit [laravel-zero.com](https://laravel-zero.com/).
+- PHP `^8.2`
+- `pdo_sqlite` extension enabled
+- Unix-like terminal (macOS/Linux) for interactive TUI mode
 
-## Support the development
-**Do you like this project? Support it by donating**
+## Install
 
-- PayPal: [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=66BYDWAT92N6L)
-- Patreon: [Donate](https://www.patreon.com/nunomaduro)
+```bash
+composer install
+```
+
+## Usage
+
+Select a database:
+
+```bash
+php db-cli select
+```
+
+Start the interactive explorer:
+
+```bash
+php db-cli open
+```
+
+`start` is an alias for `open`:
+
+```bash
+php db-cli start
+```
+
 
 ## License
 
-Laravel Zero is an open-source software licensed under the MIT license.
+DB-CLI is an open-source software licensed under the MIT license.
