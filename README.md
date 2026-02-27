@@ -42,12 +42,6 @@ php db-cli select
 Start the interactive explorer:
 
 ```bash
-php db-cli open
-```
-
-`start` is an alias for `open`:
-
-```bash
 php db-cli start
 ```
 
