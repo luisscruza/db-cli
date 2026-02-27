@@ -13,7 +13,7 @@ Interactive SQLite terminal explorer built with Laravel Zero.
 ## Features
 
 - Select and persist your active SQLite file in `db.json`
-- Single-screen TUI (`open` / `start`) with:
+- Single-screen TUI (`start`) with:
   - table sidebar navigation
   - row browsing 
   - pagination with left/right arrows
